@@ -1,0 +1,5 @@
+__pycache__/
+voice/
+uploads/
+*.mp3
+.env
